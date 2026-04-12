@@ -8,6 +8,7 @@ import PatientDetail from './pages/PatientDetail'
 import Documentation from './pages/Documentation'
 import Indicators from './pages/Indicators'
 import Profile from './pages/Profile'
+import Admin from './pages/Admin'
 
 function ProtectedRoute({ children }) {
   const { user, loading } = useApp()
@@ -29,6 +30,7 @@ export default function App() {
         <Route path="documentation" element={<Documentation />} />
         <Route path="indicators" element={<Indicators />} />
         <Route path="profile" element={<Profile />} />
+        <Route path="admin" element={<Admin />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
